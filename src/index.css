@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-ink: #1c1917;
+  --color-accent: #ea580c;
+  --color-accent-dark: #c2410c;
+  --color-cream: #faf7f2;
+}
+
+html { scroll-behavior: smooth; }
+body { background: #faf7f2; color: #1c1917; font-family: var(--font-sans); }
